@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap');
+
+
+
+:root {
+  --bg: #040405;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* GLOBAL */
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  background: var(--bg);
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+}
+
+.app-root {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.centered {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 30;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+/* ---------------------- */
+/* 🔥 RESPONSIVE TEXT 🔥 */
+/* ---------------------- */
+.decrypted {
+  color: white;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  font-family: "Cormorant Garamond", serif;
+
+  font-size: clamp(1.8rem, 6vw, 4.8rem);
+  line-height: 1.25;
+  text-align: center;
+}
+
+.subline {
+  margin-top: 10px;
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 300;
+  color: #ffb84d;
+  font-size: clamp(1rem, 3vw, 1.6rem);
+  line-height: 1.4;
+  opacity: 0.95;
+  max-width: 85%;
+}
+
+/* encrypted */
+.encrypted {
+  opacity: 0.7;
+}
+
+/* Falling Tangerines */
+.tangerine {
+  position: fixed;
+  top: -50px;
+  animation: fall 7s linear forwards;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  0% {
+    transform: translateY(-50px) rotate(0deg);
+    opacity: 1;
+  }
+
+  100% {
+    transform: translateY(120vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Light rays */
+.light-rays-container {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Container */
+.center-container {
+  width: 100%;
+  max-width: 800px;
+  padding: 30px 20px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.subline {
+  margin-top: 12px;
+  font-size: clamp(14px, 3.2vw, 22px);
+  font-weight: 300;
+  letter-spacing: 0.5px;
+  opacity: 0.85;
+  color: #eaeaea;
+  line-height: 1.4;
+}
+
+.text-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.subline {
+  margin-top: 2px;
+  font-size: clamp(14px, 2.8vw, 22px);
+  font-weight: 200;
+  color: #ff9d00;
+  line-height: 1.4;
+  text-align: center;
+  max-width: 90%;
+}
